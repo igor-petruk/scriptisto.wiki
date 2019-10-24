@@ -9,7 +9,7 @@ It works as a "shebang" for those scripts, extracting build instructions from a 
 
 ! scriptisto-begin
 ! script_src: script.f
-! build_cmd: gfortran -ffree-form -O2 script.f -o ./script
+! build_cmd: gfortran -ffree-form -O3 script.f -o ./script
 ! scriptisto-end
 
 program script

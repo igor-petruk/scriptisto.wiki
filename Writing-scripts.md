@@ -66,3 +66,49 @@ build_cmd: clang -O2 main.c -o ./script
 ```
 
 You can freely put your config after your main code, this is a matter of style and preference.
+
+## Build process
+
+`scriptisto` hashes your script to detect if it is new or has changed since. Moving a script at the moment also invalidates cache. This is how it builds your app with simplest configs like above:
+
+1. Create cache directory for the program in the user home directory and change directory there
+2. Write a source code of your script to a path, specified via `script_src`. (Blank the "shebang" line)
+3. Run a command specified via the `build_cmd`. If fails, print build logs and exit.
+4. Exec to `target_bin` (`./script` by default) passing command lines arguments correctly.
+
+If after parsing your YAML config and hashing source file `scriptisto` detects no changes since the last build, it just runs `exec` immediately. 
+
+The next section contains many more exciting options that can alter the build process.
+
+## Configuration options
+
+The configuration is a single `BuildSpec` entry:
+
+| Field  | Default | Description | 
+| ------------- | ------------- | -------- |
+| `script_src`  |  *Mandatory to specify*  | Under which filename to write your script in a cache directory, so `build_cmd` can use it |
+| `build_cmd`  |  *Mandatory to specify* | Build command to run. Runs under `bash` |
+| `target_bin`  |  `./script` | A binary to `exec` to if the build was successful. This is a path, not a shell command! |
+| `target_interpreter`  |   | If specified, `exec`s to this interpreter instead, passing `target_bin` and command arguments as arguments to this binary. Not a shell command, but a space separated list of simple strings. First string will be a target of `exec`. **Example:** `target_intepreter: /usr/bin/env deno  --no-prompt`, `target_bin: ./script.bundle.js` because you cannot directly `exec` to `./script.bundle.js`.
+| `replace_shebang_with`  |  *Empty string* | Before building, replace this `scriptisto` "shebang" with this string. **Use case 1:** Make languages that don't support "shebangs" or requiring certain text in the first line happy. **Use case 2:** For languages that support shebangs you can put their native one there, but initially use `scriptisto` for other work |
+| `files`  |  *Empty list* | A list of `File` entries to write additional files before build |
+
+`File` entry:
+
+| Field  | Default | Description | 
+| ------------- | ------------- | -------- |
+| `path`  |  *Mandatory to specify*  | A file path |
+| `content`  |  *Mandatory to specify*  | A file content |
+
+We recommend using YAML multiline syntax to specify files. Watch out for the indentation: the first line of the file in `content` determines the indentation for the rest of the `content`.
+
+```yaml
+files:
+  - path: ./file1
+    content: |
+      First line
+      Second line
+  - path: ./file2
+    content: |
+      First line in file1
+```

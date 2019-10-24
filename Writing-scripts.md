@@ -49,7 +49,7 @@ A little secret - `scriptisto` does not know it is a comment. It knows nothing a
 ...
 ```
 
-Everything to the left of the `scriptisto-` indentation, or text higher or lower the `scriptisto-` block is ignored. Now you understand that for `scriptisto` the comment in C
+Everything to the left of the `scriptisto-` indentation, or text higher or lower the `scriptisto-` block is ignored. Now you understand that for `scriptisto` a comment in C
 
 ```c
 // scriptisto-begin
@@ -58,7 +58,7 @@ Everything to the left of the `scriptisto-` indentation, or text higher or lower
 // scriptisto-end
 ```
 
-Turns to YAML config
+Turns to a YAML config
 
 ```yaml
 script_src: main.c

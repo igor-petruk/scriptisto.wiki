@@ -11,3 +11,6 @@ $ git clone https://github.com/igor-petruk/scriptisto.git
 $ cd scriptisto
 $ cargo install --path .
 ```
+# Next
+
+Proceed to [[Writing scripts|Writing-scripts]].

@@ -65,4 +65,4 @@ script_src: main.c
 build_cmd: clang -O2 main.c -o ./script
 ```
 
-You can freely put your config after your main code, this is a matter of preference.
+You can freely put your config after your main code, this is a matter of style and preference.

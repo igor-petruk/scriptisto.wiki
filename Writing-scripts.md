@@ -112,3 +112,5 @@ files:
     content: |
       First line in file1
 ```
+
+If your program is built from multiple files, we recommend using the script contents for the largest, "main" file  and `files` entries in YAML for smaller files, such as package manager configs, build or docker scripts.

@@ -33,4 +33,6 @@ end program script
 
 # Next
 
-Proceed to [[Writing scripts|Writing-scripts]].
+If you haven't installed `scriptisto`, proceed to [[Installation|Installation]].
+
+Ready to write some scripts? Go to [[Writing scripts|Writing-scripts]].

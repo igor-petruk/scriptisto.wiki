@@ -33,4 +33,4 @@ end program script
 
 # Next
 
-Proceed to [Writing scripts|Writing-scripts].
+Proceed to [[Writing scripts|Writing-scripts]].

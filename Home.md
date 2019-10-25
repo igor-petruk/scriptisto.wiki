@@ -25,6 +25,7 @@ end program script
 * **Language agnostic**. `scriptisto`'s assumptions about what it runs are close to none, it fully delegates to your build+run commands and `exec`.
 * **Amortize heavy steps for scripting languages**. Python does not need to be compiled, but verifying optional static types via [mypy](http://mypy-lang.org/) is slow. You can do it no more than once per file change.
 * **Tasks for multiple files performed by one file**. Example: You need to run a script in Docker - this requires multiple files, including `Dockerfile`. Produce those files behind the scenes in the `scriptisto` cache directory and rebuild your Docker container only when you change your code.
+* **Lightweight project bootstrap**. Sometimes you just want to try that feature you learned in a particular programming language quickly and you don't want to go through a full project setup.
 
 ## Disadvantages
 

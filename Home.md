@@ -24,12 +24,12 @@ end program script
 * **Easy to distribute**. Distribute scripts without any specific building instructions. `chmod +x` and go, provided users have a compiler.
 * **Language agnostic**. `scriptisto`'s assumptions about what it runs are close to none, it fully delegates to your build+run commands and `exec`.
 * **Amortize heavy steps for scripting languages**. Python does not need to be compiled, but verifying optional static types via [mypy](http://mypy-lang.org/) is slow. You can do it no more than once per file change.
-* **Tasks for multiple files performed by one file**. Example: You need to run a script in Docker - this requires multiple files, including `Dockerfile`. Produce those files behind the scenes in the `scriptisto` cache directory and rebuild your Docker container only when you change your code.
+* **Tasks for multiple files performed by one file**. *Example:* You need to run a script in Docker - this requires multiple files, including `Dockerfile`. Produce those files behind the scenes in the `scriptisto` cache directory and rebuild your Docker container only when you change your code.
 * **Lightweight project bootstrap**. Sometimes you just want to try that feature you learned in a particular programming language quickly and you don't want to go through a full project setup.
 
 ## Disadvantages
 
-* **Known disadvantages of scripts in general**. As with Python/Perl scripts, if you change them, save them and you immediately rely on them working for the basic stability of your system - get ready to hit build errors at some point. Example: live editing window manager panel script.
+* **Known disadvantages of scripts in general**. As with Python/Perl scripts, if you change them, save them and you immediately rely on them working for the basic stability of your system - get ready to hit build errors at some point. *Example:* live editing a window manager panel script.
 * **Highlighting, formatting and completion issues in editors/IDE**. Strictly speaking if you add a "shebang" to your C file - this is not a correct C anymore. Use `scriptisto` if you don't heavily rely on your IDE help. Maybe someday there will be special `scriptisto` plugins for those.
 
 # Next

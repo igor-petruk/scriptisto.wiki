@@ -1,10 +1,18 @@
-### Deb package (Debian, Ubuntu, ...)
+### DEB package (Debian, Ubuntu, ...)
 
 Download the latest package from [Releases](https://github.com/igor-petruk/scriptisto/releases/latest) and install it via
 
 ```shell
 $ dpkg -i scriptisto_<version>.deb
 ```
+### RPM package (Fedora, CentOS, openSUSE, RHEL, ...)
+
+Download the latest package from [Releases](https://github.com/igor-petruk/scriptisto/releases/latest) and install it via
+
+```shell
+$ rpm -i scriptisto_<version>.rpm
+```
+
 ### Standalone binary for any Linux
 
 Download a statically linked binary of the latest release - [scriptisto.bz2](https://github.com/igor-petruk/scriptisto/releases/latest/download/scriptisto.bz2). 

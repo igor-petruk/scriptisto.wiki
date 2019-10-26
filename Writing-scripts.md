@@ -3,9 +3,9 @@
 The best way to start a new script is to generate the basic one from a template. List all available templates:
 
 ```shell
-$ scriptisto -g
-Usage: -g <lang>. Available:
-[
+$ scriptisto new
+Usage: scriptisto new <lang> | tee ./new-script
+Available languages: [
     "c",
     "chicken",
     "cpp",
@@ -17,7 +17,7 @@ Usage: -g <lang>. Available:
 Then generate a new script. For example for Haskell:
 
 ```shell
-$ scriptisto -g haskell | tee script.hs
+$ scriptisto new haskell | tee script.hs
 #!/usr/bin/env scriptisto
 
 -- scriptisto-begin

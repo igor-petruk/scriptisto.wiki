@@ -2,14 +2,14 @@
 
 Download the latest package from [Releases](https://github.com/igor-petruk/scriptisto/releases/latest) and install it via
 
-```shell
+```console
 # dpkg -i scriptisto_<version>.deb
 ```
 ### RPM package (Fedora, CentOS, openSUSE, RHEL, ...)
 
 Download the latest package from [Releases](https://github.com/igor-petruk/scriptisto/releases/latest) and install it via
 
-```shell
+```console
 # rpm -i scriptisto_<version>.rpm
 ```
 

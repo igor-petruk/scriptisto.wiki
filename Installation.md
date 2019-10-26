@@ -1,8 +1,17 @@
-### Prebuilt binary
+### Deb package (Debian, Ubuntu, ...)
+
+Download the latest package from [Releases](https://github.com/igor-petruk/scriptisto/releases/latest) and install it via
+
+```shell
+$ dpkg -i scriptisto_<version>.deb
+```
+### Standalone binary for any Linux
 
 Download a statically linked binary of the latest release - [scriptisto.bz2](https://github.com/igor-petruk/scriptisto/releases/latest/download/scriptisto.bz2). 
 
 It was securely built on a public [Drone CI Server](https://cloud.drone.io/igor-petruk/scriptisto).
+
+It only relies on the most basic Unix utilities like `bash` or `env`, so you should be able to use it on any Linux distribution.
 
 ### Crates.io
 

@@ -26,6 +26,7 @@ end program script
 * **Amortize heavy steps for scripting languages**. Python does not need to be compiled, but verifying optional static types via [mypy](http://mypy-lang.org/) is slow. You can do it no more than once per file change.
 * **Tasks for multiple files performed by one file**. *Example:* You need to run a script in Docker - this requires multiple files, including `Dockerfile`. Produce those files behind the scenes in the `scriptisto` cache directory and rebuild your Docker container only when you change your code.
 * **Lightweight project bootstrap**. Sometimes you just want to try that feature you learned in a particular programming language quickly and you don't want to go through a full project setup.
+* **[Build in Docker](https://github.com/igor-petruk/scriptisto/wiki/Writing-scripts#builds-in-docker)**. No need to have a compiler on the machine, the static binary can be linked in the container that has all the tools.
 
 ## Disadvantages
 

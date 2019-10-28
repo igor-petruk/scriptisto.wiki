@@ -126,11 +126,6 @@ Find some `docker-*` templates via `scriptisto new` command.
 
 Builds in Docker enabled by populating the `docker_build` config entry, defined as such:
 
-    pub dockerfile: Option<String>,
-    pub src_mount_dir: Option<String>,
-    #[serde(default)]
-    pub extra_args: Vec<String>,
-
 | Field  | Default | Description | 
 | ------------- | ------------- | -------- |
 | `dockerfile`  |  *Mandatory to specify*  | A multiline content of a `Dockerfile` to make your image. In the simplest form use `dockerfile: FROM my_image` to use `my_image` from Docker Hub as is. |

@@ -92,6 +92,7 @@ The configuration is a single `BuildSpec` entry:
 | `target_interpreter`  |   | If specified, `exec`s to this interpreter instead, passing `target_bin` and command arguments as arguments to this binary. Not a shell command, but a space separated list of simple strings. First string will be a target of `exec`. **Example:** `target_intepreter: /usr/bin/env deno  --no-prompt`, `target_bin: ./script.bundle.js` because you cannot directly `exec` to `./script.bundle.js`.
 | `replace_shebang_with`  |  *Empty string* | Before building, replace this `scriptisto` "shebang" with this string. **Use case 1:** Make languages that don't support "shebangs" or requiring certain text in the first line happy. **Use case 2:** For languages that support shebangs you can put their native one there, but initially use `scriptisto` for other work |
 | `files`  |  *Empty list* | A list of `File` entries to write additional files before build |
+| `docker_build` | | Enables build in a docker container. See [Builds in Docker](#builds-in-docker-docker) section. |
 
 `File` entry:
 
@@ -114,3 +115,26 @@ files:
 ```
 
 If your program is built from multiple files, we recommend using the script contents for the largest, "main" file  and `files` entries in YAML for smaller files, such as package manager configs, build or docker scripts.
+
+## Builds in Docker
+
+With `scriptisto` you can build your binary in an automatically managed Docker container, without having compilers installed on host. If you build your binary statically, you will be able to run it on host. There are a lot if images that help you building static binaries, starting from `alpine` offering a [MUSL](https://www.musl-libc.org/) toolchain, to more specialized images.
+
+Find some `docker-*` templates via `scriptisto new` command. 
+
+**Examples:** [C](https://github.com/igor-petruk/scriptisto/blob/master/examples/docker-c.c), [Rust](https://github.com/igor-petruk/scriptisto/blob/master/examples/docker-rust.rs). No need to have anything but Docker installed!
+
+Builds in Docker enabled by populating the `docker_build` config entry, defined as such:
+
+    pub dockerfile: Option<String>,
+    pub src_mount_dir: Option<String>,
+    #[serde(default)]
+    pub extra_args: Vec<String>,
+
+| Field  | Default | Description | 
+| ------------- | ------------- | -------- |
+| `dockerfile`  |  *Mandatory to specify*  | A multiline content of a `Dockerfile` to make your image. In the simplest form use `dockerfile: FROM my_image` to use `my_image` from Docker Hub as is. |
+| `src_mount_dir`  |   | If specified, mount your source cache directory to this path in container. For example your `script_src` will be here. |
+| `extra_args`  |  *empty*  | Extra args to pass to a `docker run` command. **Example:** `extra_args: [-v,cargo-cache:/root/.cargo/registry]` to cache `cargo` artifacts between builds. |
+
+`scriptisto` produces and reuses `scriptisto-*` Docker images on your machine. Remove them to rebuild them from scratch (e.g. with newer software).

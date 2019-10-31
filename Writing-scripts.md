@@ -88,6 +88,7 @@ The configuration is a single `BuildSpec` entry:
 | ------------- | ------------- | -------- |
 | `script_src`  |  *Mandatory to specify*  | Under which filename to write your script in a cache directory, so `build_cmd` can use it |
 | `build_cmd`  |  *Mandatory to specify* | Build command to run. Runs under `bash` |
+| `build_once_cmd`  |  | Build command to run on the first run *only*. |
 | `target_bin`  |  `./script` | A binary to `exec` to if the build was successful. This is a path, not a shell command! |
 | `target_interpreter`  |   | If specified, `exec`s to this interpreter instead, passing `target_bin` and command arguments as arguments to this binary. Not a shell command, but a space separated list of simple strings. First string will be a target of `exec`. **Example:** `target_intepreter: /usr/bin/env deno  --no-prompt`, `target_bin: ./script.bundle.js` because you cannot directly `exec` to `./script.bundle.js`.
 | `replace_shebang_with`  |  *Empty string* | Before building, replace this `scriptisto` "shebang" with this string. **Use case 1:** Make languages that don't support "shebangs" or requiring certain text in the first line happy. **Use case 2:** For languages that support shebangs you can put their native one there, but initially use `scriptisto` for other work |

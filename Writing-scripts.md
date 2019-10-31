@@ -33,7 +33,7 @@ $ chmod +x script.hs
 $ ./script.hs
 Hello, Haskell!
 ```
-Try to run it second time - this time it will be very fast! `scriptisto` re-used the native optimized Haskell binary it built during the first run.
+Try to run it second time - this time it will be very fast! `scriptisto` re-used the native optimized Haskell binary it built during the first run. To learn how to force rebuilds see [Control Build Trigger](Running-scripts#control-build-trigger) section.
 
 # Configuration in the comments
 

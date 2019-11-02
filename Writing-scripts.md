@@ -14,7 +14,9 @@ Available languages: [
 ]
 ```
 
-Then generate a new script. For example for Haskell:
+*Tip: You can add or redefine your script templates with `scriptisto template` command.*
+
+Now generate a new script. For example for Haskell:
 
 ```shell
 $ scriptisto new haskell | tee script.hs

@@ -19,3 +19,7 @@ Sometimes it is desired to control the cache use during active development. For 
 | `<unset>` | Normal run. Fully use cached binaries, if available. |
 | `source` | Always run `docker build` (if configured) and `build_cmd`. Same as if you changed the source file |
 | `full` | Always run `docker build --no-cache` (if configured), `build_once_cmd` and `build_cmd`. Same as you have NEVER build the script before |
+
+## Build logs
+
+By default the build logs are supressed. You can enable them by setting `SCRIPTISTO_BUILD_LOGS` environment to any value.

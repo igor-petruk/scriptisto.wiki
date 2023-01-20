@@ -13,6 +13,12 @@ Download the latest package from [Releases](https://github.com/igor-petruk/scrip
 # rpm -i scriptisto_<version>.rpm
 ```
 
+# Homebrew or Linuxbrew
+
+```console
+$ brew install igor-petruk/tap/scriptisto
+```
+
 ### Standalone binary for any Linux
 
 Download a statically linked binary of the latest release - [scriptisto.bz2](https://github.com/igor-petruk/scriptisto/releases/latest/download/scriptisto.bz2). 

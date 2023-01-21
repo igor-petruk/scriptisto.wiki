@@ -16,7 +16,7 @@ Download the latest package from [Releases](https://github.com/igor-petruk/scrip
 # Homebrew or Linuxbrew
 
 ```console
-$ brew install igor-petruk/tap/scriptisto
+$ brew install scriptisto
 ```
 
 ### Standalone binary for any Linux

@@ -21,7 +21,7 @@ end program script
 
 * **Fast to develop and fast to run**. Combine a scripting development experience and a performance of the heavily-optimized release build of strongly typed native languages such as C, C++ and Rust.
 * **Automatic dependency resolution**. Fetch your dependencies behind the scenes from a language specific package manager - NPM or Cargo
-* **Easy to distribute**. Distribute scripts without any specific building instructions. `chmod +x` and go, provided users have a compiler.
+* **Easy to distribute**. Distribute scripts without any specific building instructions. `chmod +x` and go, provided users have a compiler and `scriptisto`.
 * **Language agnostic**. `scriptisto`'s assumptions about what it runs are close to none, it fully delegates to your build+run commands and `exec`.
 * **Amortize heavy steps for scripting languages**. Python does not need to be compiled, but verifying optional static types via [mypy](http://mypy-lang.org/) is slow. You can do it no more than once per file change.
 * **Tasks for multiple files performed by one file**. *Example:* You need to run a script in Docker - this requires multiple files, including `Dockerfile`. Produce those files behind the scenes in the `scriptisto` cache directory and rebuild your Docker container only when you change your code.

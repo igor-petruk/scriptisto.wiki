@@ -13,7 +13,7 @@ Download the latest package from [Releases](https://github.com/igor-petruk/scrip
 # rpm -i scriptisto_<version>.rpm
 ```
 
-# Homebrew or Linuxbrew
+### Homebrew or Linuxbrew
 
 ```console
 $ brew install scriptisto
@@ -26,6 +26,14 @@ Download a statically linked binary of the latest release - [scriptisto.bz2](htt
 It was securely built on a public [Drone CI Server](https://cloud.drone.io/igor-petruk/scriptisto).
 
 It only relies on the most basic Unix utilities like `bash` or `env`, so you should be able to use it on any Linux distribution.
+
+### NetBSD
+
+On NetBSD, a precompiled binary is available from the official repositories. To install it, simply run:
+
+```shell
+pkgin install scriptisto
+```
 
 ### Crates.io
 

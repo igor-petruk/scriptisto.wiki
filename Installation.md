@@ -1,3 +1,5 @@
+[![Packaging status](https://repology.org/badge/vertical-allrepos/scriptisto.svg)](https://repology.org/project/scriptisto/versions)
+
 ### DEB package (Debian, Ubuntu, ...)
 
 `scriptisto` was accepted into Debian Testing, so it may be available in your Debian or derivative simply via

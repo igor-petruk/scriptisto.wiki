@@ -1,6 +1,12 @@
 ### DEB package (Debian, Ubuntu, ...)
 
-Download the latest package from [Releases](https://github.com/igor-petruk/scriptisto/releases/latest) and install it via
+`scriptisto` was accepted into Debian Testing, so it may be available in your Debian or derivative simply via
+
+```console
+# apt-get install scriptisto
+```
+
+Otherwise download the latest package from [Releases](https://github.com/igor-petruk/scriptisto/releases/latest) and install it via
 
 ```console
 # dpkg -i scriptisto_<version>.deb

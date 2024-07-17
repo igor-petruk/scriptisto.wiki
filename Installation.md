@@ -29,7 +29,7 @@ $ brew install scriptisto
 
 ### Standalone binary for any Linux
 
-Download a statically linked binary of the latest release - [scriptisto.bz2](https://github.com/igor-petruk/scriptisto/releases/latest/download/scriptisto.bz2). 
+Download a statically linked binary of the latest release - [scriptisto-x86_64-unknown-linux-musl.tar.bz2](https://github.com/igor-petruk/scriptisto/releases/download/latest/scriptisto-x86_64-unknown-linux-musl.tar.bz2). 
 
 It was securely built on a public [Drone CI Server](https://cloud.drone.io/igor-petruk/scriptisto).
 

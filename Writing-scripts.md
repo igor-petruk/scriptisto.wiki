@@ -125,7 +125,7 @@ With `scriptisto` you can build your binary in an automatically managed Docker c
 
 Find some `docker-*` templates via `scriptisto new` command. 
 
-**Examples:** [C](https://github.com/igor-petruk/scriptisto/blob/master/examples/docker-c.c), [Rust](https://github.com/igor-petruk/scriptisto/blob/master/examples/docker-rust.rs). No need to have anything but Docker installed!
+**Examples:** [C](https://github.com/igor-petruk/scriptisto/blob/master/data/templates/docker-c.c), [Rust](https://github.com/igor-petruk/scriptisto/blob/master/data/templates/docker-rust.rs). No need to have anything but Docker installed!
 
 Builds in Docker enabled by populating the `docker_build` config entry, defined as such:
 
